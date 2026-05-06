@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\facec.lab04\\source\\repos\\umfg-messagebroker.console\\umfg.consumer.console\\umfg.consumer.console.csproj": {}
+    "C:\\Users\\facec.lab04\\source\\repos\\jairjr09\\aula-prog-04-05-2026\\umfg.consumer.console\\umfg.consumer.console.csproj": {}
   },
   "projects": {
-    "C:\\Users\\facec.lab04\\source\\repos\\umfg-messagebroker.console\\umfg.consumer.console\\umfg.consumer.console.csproj": {
+    "C:\\Users\\facec.lab04\\source\\repos\\jairjr09\\aula-prog-04-05-2026\\umfg.consumer.console\\umfg.consumer.console.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\facec.lab04\\source\\repos\\umfg-messagebroker.console\\umfg.consumer.console\\umfg.consumer.console.csproj",
+        "projectUniqueName": "C:\\Users\\facec.lab04\\source\\repos\\jairjr09\\aula-prog-04-05-2026\\umfg.consumer.console\\umfg.consumer.console.csproj",
         "projectName": "umfg.consumer.console",
-        "projectPath": "C:\\Users\\facec.lab04\\source\\repos\\umfg-messagebroker.console\\umfg.consumer.console\\umfg.consumer.console.csproj",
+        "projectPath": "C:\\Users\\facec.lab04\\source\\repos\\jairjr09\\aula-prog-04-05-2026\\umfg.consumer.console\\umfg.consumer.console.csproj",
         "packagesPath": "C:\\Users\\facec.lab04\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\facec.lab04\\source\\repos\\umfg-messagebroker.console\\umfg.consumer.console\\obj\\",
+        "outputPath": "C:\\Users\\facec.lab04\\source\\repos\\jairjr09\\aula-prog-04-05-2026\\umfg.consumer.console\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

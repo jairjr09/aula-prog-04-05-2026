@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Novo Perfil",
+    "Projects": [
+      {
+        "Path": "umfg.publisher.console\\umfg.publisher.console.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "umfg.consumer.console\\umfg.consumer.console.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

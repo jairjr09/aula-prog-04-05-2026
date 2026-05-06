@@ -8,6 +8,7 @@ namespace umfg.publisher.console
     {
         private const string C_CONNECTION = "amqps://nsberkgo:dtHxBp9FZVLmFqfpem0FIHueplxtKbyz@jackal.rmq.cloudamqp.com/nsberkgo";
         private const string C_QUEUE = "umfg-programacao-iv-teste-2026";
+
         static async Task Main(string[] args)
         {
             try
@@ -19,27 +20,35 @@ namespace umfg.publisher.console
                 var connection = await connectionFactory.CreateConnectionAsync();
                 var channel = await connection.CreateChannelAsync();
 
-                Console.WriteLine("Início de envio de mensagens!");
+                Console.WriteLine("Inicio envio de mensagens!");
 
-                await channel.QueueDeclareAsync(C_QUEUE, 
+                await channel.QueueDeclareAsync(queue: C_QUEUE,
                     durable: false,
                     exclusive: false,
                     autoDelete: false,
                     arguments: null);
 
+                var properties = new BasicProperties
+                {
+                    Persistent = true
+                };
+
                 foreach (var numero in Enumerable.Range(1, 10))
                 {
+                    
                     await Task.Delay(TimeSpan.FromSeconds(1));
-                    await channel.BasicPublishAsync(
-                        exchange: "",
-                        routingKey: C_QUEUE,
-                        mandatory: false,
-                        basicProperties: null,
-                        body: Encoding.UTF8.GetBytes($"{numero}° Hello World!"),
-                        cancellationToken: null);
+
+                    await channel.BasicPublishAsync("",
+                        C_QUEUE,
+                        false,
+                        properties,
+                        Encoding.UTF8.GetBytes($"{numero}º Hello Word!"),
+                        CancellationToken.None);
+
+                    Console.WriteLine($"Enviando mensagem {numero}.");
                 }
 
-                Console.WriteLine("Fim de envio de mensagens!");
+                Console.WriteLine("Fim envio de mensagens!");
             }
             catch (Exception ex)
             {

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "rOglZAUMbjc=",
+  "dgSpecHash": "HvwMG2JReDw=",
   "success": true,
-  "projectFilePath": "C:\\Users\\facec.lab04\\source\\repos\\umfg-messagebroker.console\\umfg.publisher.console\\umfg.publisher.console.csproj",
+  "projectFilePath": "C:\\Users\\facec.lab04\\source\\repos\\jairjr09\\aula-prog-04-05-2026\\umfg.publisher.console\\umfg.publisher.console.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\facec.lab04\\.nuget\\packages\\rabbitmq.client\\7.2.1\\rabbitmq.client.7.2.1.nupkg.sha512",
     "C:\\Users\\facec.lab04\\.nuget\\packages\\system.io.pipelines\\8.0.0\\system.io.pipelines.8.0.0.nupkg.sha512",
